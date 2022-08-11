@@ -1,24 +1,25 @@
 Read and write to files in the user folder with no limitations.
 
 ## Example code:
+
 ```py
-def setup(u: User):
+def setup_event(u: User):
     print('Download all required files')
     u.download('https://github.com/legopitstop/UserFolder/archive/refs/tags/v1.0.2.zip', 'temp.zip')
     u.unarchive('temp.zip')
 
-user = User('com.author.example_name', setup)
+user = User('com.author.example_name', setup_event)
 user.show()
 ```
 
-## Arguments
+## Arguments:
 
 |argument| value|
 |--|--|
 |id|The unique id just for this package. Must match regex: `[^a-z._\-0-9]`|
 |setupcommand|callback function|
 
-## Methods
+## Methods:
 
 ```py
 User.join(*paths)
