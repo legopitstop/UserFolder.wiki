@@ -1,1 +1,1 @@
-**UserFolder** by Legopitstop (c) 2022
+**UserFolder** by [Legopitstop](https://github.com/legopitstop) (c) 2022
