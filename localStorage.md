@@ -1,4 +1,4 @@
-General storage class. Allows you to store key/values in the user folder. Sub-class of [Storage](./Storage.md)
+General storage class. Allows you to store key/values in the user folder. Sub-class of [Storage](./Storage)
 
 ## Example Code:
 
