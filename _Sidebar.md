@@ -1,5 +1,6 @@
 General Information
 - [Home](./Home)
+- [Planned](./Planned)
 
 Classes
 - [User](./User)
