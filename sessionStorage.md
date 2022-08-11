@@ -1,4 +1,4 @@
-Similar to [localStorage](./localStorage) but gets cleared entrytime the program starts. Sub-class of [Storage](./Storage)
+Similar to [localStorage](./localStorage) but gets cleared entrytime the program starts. Sub-class of [Storage](./Storage). Saves the file in `.session/UUID.yaml` in the user folder.
 
 ## Example Code:
 
