@@ -1,4 +1,4 @@
-General config file for the program settings
+General config file for the program settings. Saves the file as `.cfg` in the user folder.
 
 ## Example Code:
 
