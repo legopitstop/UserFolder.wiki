@@ -16,7 +16,7 @@ print(version)
 
 |argument|value|
 |--|--|
-|user|The User class for the local storage.|
+|user|The [User](./User) class for the local storage.|
 
 ## Methods:
 
