@@ -4,6 +4,6 @@ General Information
 Classes
 - [User](./User)
 - [Storage](./Storage)
- - [localStorage](./localStorage)
- - [sessionStorage](./sessionStorage)
+  - [localStorage](./localStorage)
+  - [sessionStorage](./sessionStorage)
 - [Config](./Config)
