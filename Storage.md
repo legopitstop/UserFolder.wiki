@@ -16,7 +16,7 @@ print(version)
 
 |argument|value|
 |--|--|
-|user|The User class for the storage.|
+|user|The [User](./User) class for the storage.|
 |filename|The name of the file to store all values.|
 
 ## Methods:
