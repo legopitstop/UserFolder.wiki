@@ -1,4 +1,4 @@
-General storage class. Allows you to store key/values in the user folder. Sub-class of [Storage](./Storage)
+General storage class. Allows you to store key/values in the user folder. Sub-class of [Storage](./Storage). Saves the file as `localStorage.yaml` in user folder.
 
 ## Example Code:
 
