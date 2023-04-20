@@ -5,7 +5,7 @@ Returns the root user. If not defined it will create a user
 import UserFolder
 
 # create user
-user = UserFolder('com.legopitstop.example')
+user = UserFolder.User('com.legopitstop.example')
 
 # get user
 user2 = UserFolder.getUser()
