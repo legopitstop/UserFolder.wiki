@@ -1,4 +1,4 @@
-Returns the root config. If not defined it will create a config
+Returns the root [Config](./Config). If not defined it will create a config
 
 ## Example code:
 ```py
