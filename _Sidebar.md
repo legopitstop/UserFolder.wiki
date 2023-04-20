@@ -11,6 +11,7 @@ Classes
 - [Cache](./Cache)
 - [ConfigDialog](./ConfigDialog)
 - [CTkConfigDialog](./CTkConfigDialog)
+- [TrackEvent](./TrackEvent)
 
 Methods
 - [getUser](./getUser)
