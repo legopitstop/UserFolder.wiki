@@ -8,3 +8,11 @@ Classes
   - [localStorage](./localStorage)
   - [sessionStorage](./sessionStorage)
 - [Config](./Config)
+- [Cache](./Cache)
+
+Methods
+- [getUser](./getUser)
+- [getConfig](./getConfig)
+- [getSessionStorage](./getSessionStorage)
+- [getCache](./getCache)
+- [getLocalStorage](./getLocalStorage)
