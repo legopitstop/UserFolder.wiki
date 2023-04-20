@@ -9,6 +9,8 @@ Classes
   - [sessionStorage](./sessionStorage)
 - [Config](./Config)
 - [Cache](./Cache)
+- [ConfigDialog](./ConfigDialog)
+- [CTkConfigDialog](./CTkConfigDialog)
 
 Methods
 - [getUser](./getUser)
