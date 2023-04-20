@@ -1,4 +1,4 @@
-Returns the root local storage. If not defined it will create a local storage
+Returns the root [localStorage](./localStorage). If not defined it will create a local storage
 
 ## Example code:
 ```py
