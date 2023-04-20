@@ -1,4 +1,4 @@
-Returns the root session storage. If not defined it will create a session storage
+Returns the root [sessionStorage](./sessionStorage). If not defined it will create a session storage
 
 ## Example code:
 ```py
