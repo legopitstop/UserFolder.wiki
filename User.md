@@ -18,6 +18,7 @@ user.show()
 |--|--|
 |id|The unique id just for this package. Must match regex: `[^a-z._\-0-9]`|
 |setupcommand|callback function|
+|path|Path to the user folder. default "C:/Users/<name>/.python/<id>"|
 
 ## Methods:
 
