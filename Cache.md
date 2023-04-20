@@ -24,10 +24,10 @@ img.show()
 ## Methods:
 
 ```py
-User.exists(*path)
-User.key(*path)
-User.add_file(*path, rewrite)
-User.add_directory(*path, rewrite)
-User.remove_file(*path)
-User.get_file(*path)
+Cache.exists(*path)
+Cache.key(*path)
+Cache.add_file(*path, rewrite)
+Cache.add_directory(*path, rewrite)
+Cache.remove_file(*path)
+Cache.get_file(*path)
 ```
