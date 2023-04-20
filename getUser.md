@@ -1,4 +1,4 @@
-Returns the root user. If not defined it will create a user
+Returns the root [User](./User). If not defined it will create a user
 
 ## Example code:
 ```py
